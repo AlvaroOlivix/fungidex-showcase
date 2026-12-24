@@ -11,7 +11,6 @@ The app's interface and educational content are currently in Spanish.
 <p align="center">
   <img src="docs/images/fungidex-home.png" alt="FungiDex mycology home screen" width="250">
   <img src="docs/images/mycology-guide.png" alt="Mycology introduction screen" width="250">
-  <img src="docs/images/ai-identification.png" alt="Mushroom identification options" width="250">
   <img src="docs/images/ai-identification-feature.png" alt="AI mushroom classifier screen with the gallery closed" width="250">
 </p>
 
