@@ -12,20 +12,15 @@ The app's interface and educational content are currently in Spanish.
   <img src="docs/images/fungidex-home.png" alt="FungiDex mycology home screen" width="250">
   <img src="docs/images/mycology-guide.png" alt="Mycology introduction screen" width="250">
   <img src="docs/images/ai-identification.png" alt="Mushroom identification options" width="250">
-  <img src="docs/images/ai-identification-feature.png" alt="AI mushroom classifier with camera and gallery controls" width="250">
+  <img src="docs/images/ai-identification-feature.png" alt="AI mushroom classifier screen with the gallery closed" width="250">
 </p>
 
 ### Profile and developer section
 
-The profile area links to the developer directory and project resources. These emulator captures show the full Settings screen and separate close-ups of both entries.
+The profile area links to the developer directory and project resources. This emulator capture shows the complete Settings screen, including both entries.
 
 <p align="center">
   <img src="docs/images/profile.png" alt="FungiDex profile screen" width="250">
-</p>
-
-<p align="center">
-  <img src="docs/images/profile-developers-entry.png" alt="Developers entry in Settings" width="400">
-  <img src="docs/images/profile-resources-entry.png" alt="Resources entry in Settings" width="400">
 </p>
 
 ## Features
@@ -51,14 +46,22 @@ The profile area links to the developer directory and project resources. These e
 
 The project uses `minSdk 26`, `targetSdk 34`, and `compileSdk 35`.
 
+## AI model training and recognition
+
+The mushroom classifier uses a pre-trained image model based on ResNet50. The original contribution notes describe preparing it with Python scripts and a Jupyter notebook, filtering out damaged images, and converting the Keras `.h5` model to TensorFlow Lite (`.tflite`) for Android. The source dataset was reported to require roughly 75 GB and is not included in this showcase repository.
+
+The current app maps the model's six outputs to five named mushroom species and a **No seta** ("not a mushroom") label. At runtime, it resizes each photo to 224 × 224 pixels, subtracts channel-specific means from its RGB values, runs the TensorFlow Lite model, and applies softmax to display the highest-scoring label and score.
+
+The source dataset, training scripts, exact image counts, train/validation split, training parameters, and evaluation metrics are not included here, so no accuracy or generalization claim is made. Results are informational and must not be used to decide whether a mushroom is safe to eat.
+
 ## My work
 
 The following contributions are associated with the **AlvaroOlivix** account in the repository's commit history:
 
-- **Expanded the mycology guide** — developed the guide's text and detail screens and added image zoom support ([PR #82](https://github.com/iesalonsodemadrigal/android-fungidex/pull/82)).
-- **Built the developer directory** — implemented its feature structure, API integration, data mapping, list navigation, and presentation ([PR #21](https://github.com/iesalonsodemadrigal/android-fungidex/pull/21), [PR #48](https://github.com/iesalonsodemadrigal/android-fungidex/pull/48), [PR #59](https://github.com/iesalonsodemadrigal/android-fungidex/pull/59)).
-- **Improved developer data handling** — added result-based error handling and a Room-backed cache with a time-to-live ([PR #62](https://github.com/iesalonsodemadrigal/android-fungidex/pull/62), [PR #70](https://github.com/iesalonsodemadrigal/android-fungidex/pull/70)).
-- **Polished the loading experience** — added skeleton loading feedback to the developer list ([PR #72](https://github.com/iesalonsodemadrigal/android-fungidex/pull/72)).
+- **Expanded the mycology guide** — developed the guide's text and detail screens and added image zoom support.
+- **Built the developer directory** — implemented its feature structure, API integration, data mapping, list navigation, and presentation.
+- **Improved developer data handling** — added result-based error handling and a Room-backed cache with a time-to-live.
+- **Polished the loading experience** — added skeleton loading feedback to the developer list.
 
 ## Getting started
 
