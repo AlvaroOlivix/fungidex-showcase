@@ -1,14 +1,10 @@
 # FungiDex
 
-FungiDex is a native Android app for learning about fungi, exploring mushroom species, and keeping a personal record of field finds. It combines a mycology guide and mushroom catalogue with identification tools, a collection album, and augmented-reality mushroom hunting.
-
-The app's interface and educational content are currently in Spanish.
-
-## Purpose and project status
-
-FungiDex was conceived as a digital field notebook for nature outings: helping users identify mushroom species and record the fungi they find or collect in a personal album with photos, notes, dates, and optional location data. The mycology guide and species catalogue provide supporting reference material.
+FungiDex is a native Android app conceived as a digital field notebook for nature outings. It helps users identify mushroom species and record the fungi they find or collect in a personal album with photos, notes, dates, and optional location data. Its mycology guide and species catalogue provide supporting reference material, alongside identification tools and augmented-reality features.
 
 FungiDex is an educational project actively developed by students from different cohorts of Spain's DAM (Multiplatform Application Development) program. This README documents the app's state and my contributions only up to the end of my participation; development continues, and later cohorts may add or change features.
+
+The app's interface and educational content are currently in Spanish.
 
 > **Pre-AI development sample:** FungiDex was developed before generative-AI coding tools were part of the workflow. It is presented as a sample built without AI-assisted or automated code generation. The app's TensorFlow Lite mushroom classifier is product functionality, not a tool used to create the project.
 
