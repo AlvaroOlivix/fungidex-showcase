@@ -46,33 +46,8 @@ The profile area links to the developer directory and project resources. These e
 
 The project uses `minSdk 26`, `targetSdk 34`, and `compileSdk 35`.
 
-## My work
-
-The following contributions are associated with the **AlvaroOlivix** account in the repository's commit history:
-
-- **Expanded the mycology guide** — developed the guide's text and detail screens and added image zoom support
-- **Built the developer directory** — implemented its feature structure, API integration, data mapping, list navigation, and presentation
-- **Improved developer data handling** — added result-based error handling and a Room-backed cache with a time-to-live 
-- **Polished the loading experience** — added skeleton loading feedback to the developer list.
-## Getting started
-
-1. Open the project in Android Studio with JDK 17 or newer and Android SDK Platform 35 installed.
-2. Add the Firebase configuration file `app/google-services.json` for the `edu.iesam.fungidex` application. This file is intentionally excluded from version control; do not commit credentials or environment-specific Firebase configuration.
-3. Sync the project with Gradle and run the `app` configuration on an Android device or emulator (Android 8.0 / API 26 or newer).
-
-To build a debug APK from a terminal:
-
-```shell
-./gradlew assembleDebug
-```
-
-On Windows, use:
-
-```powershell
-.\gradlew.bat assembleDebug
-```
-
 ## Links
 
 - [Project website](https://fungidex.aulapragmatica.es/)
 - [Google Play listing](https://play.google.com/store/apps/details?id=edu.iesam.fungidex)
+The links are maybe not available.
