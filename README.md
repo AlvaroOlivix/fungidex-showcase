@@ -12,6 +12,7 @@ The app's interface and educational content are currently in Spanish.
   <img src="docs/images/fungidex-home.png" alt="FungiDex mycology home screen" width="250">
   <img src="docs/images/mycology-guide.png" alt="Mycology introduction screen" width="250">
   <img src="docs/images/ai-identification.png" alt="Mushroom identification options" width="250">
+  <img src="docs/images/ai-identification-feature.png" alt="AI mushroom classifier with camera and gallery controls" width="250">
 </p>
 
 ### Profile and developer section
@@ -22,6 +23,10 @@ The profile area links to the developer directory and project resources. These e
   <img src="docs/images/profile.png" alt="FungiDex profile screen" width="250">
 </p>
 
+<p align="center">
+  <img src="docs/images/profile-developers-entry.png" alt="Developers entry in Settings" width="400">
+  <img src="docs/images/profile-resources-entry.png" alt="Resources entry in Settings" width="400">
+</p>
 
 ## Features
 
@@ -46,8 +51,34 @@ The profile area links to the developer directory and project resources. These e
 
 The project uses `minSdk 26`, `targetSdk 34`, and `compileSdk 35`.
 
+## My work
+
+The following contributions are associated with the **AlvaroOlivix** account in the repository's commit history:
+
+- **Expanded the mycology guide** — developed the guide's text and detail screens and added image zoom support ([PR #82](https://github.com/iesalonsodemadrigal/android-fungidex/pull/82)).
+- **Built the developer directory** — implemented its feature structure, API integration, data mapping, list navigation, and presentation ([PR #21](https://github.com/iesalonsodemadrigal/android-fungidex/pull/21), [PR #48](https://github.com/iesalonsodemadrigal/android-fungidex/pull/48), [PR #59](https://github.com/iesalonsodemadrigal/android-fungidex/pull/59)).
+- **Improved developer data handling** — added result-based error handling and a Room-backed cache with a time-to-live ([PR #62](https://github.com/iesalonsodemadrigal/android-fungidex/pull/62), [PR #70](https://github.com/iesalonsodemadrigal/android-fungidex/pull/70)).
+- **Polished the loading experience** — added skeleton loading feedback to the developer list ([PR #72](https://github.com/iesalonsodemadrigal/android-fungidex/pull/72)).
+
+## Getting started
+
+1. Open the project in Android Studio with JDK 17 or newer and Android SDK Platform 35 installed.
+2. Add the Firebase configuration file `app/google-services.json` for the `edu.iesam.fungidex` application. This file is intentionally excluded from version control; do not commit credentials or environment-specific Firebase configuration.
+3. Sync the project with Gradle and run the `app` configuration on an Android device or emulator (Android 8.0 / API 26 or newer).
+
+To build a debug APK from a terminal:
+
+```shell
+./gradlew assembleDebug
+```
+
+On Windows, use:
+
+```powershell
+.\gradlew.bat assembleDebug
+```
+
 ## Links
 
 - [Project website](https://fungidex.aulapragmatica.es/)
 - [Google Play listing](https://play.google.com/store/apps/details?id=edu.iesam.fungidex)
-The links are maybe not available.
