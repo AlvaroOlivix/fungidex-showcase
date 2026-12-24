@@ -16,11 +16,15 @@ The app's interface and educational content are currently in Spanish.
 
 ### Profile and developer section
 
-The profile area links to the developer directory and project resources. These emulator captures show the full profile screen and a focused crop of its developer entry.
+The profile area links to the developer directory and project resources. These emulator captures show the full Settings screen and separate close-ups of both entries.
 
 <p align="center">
   <img src="docs/images/profile.png" alt="FungiDex profile screen" width="250">
-  <img src="docs/images/profile-developer-section.png" alt="Profile section highlighting the developer directory entry" width="500">
+</p>
+
+<p align="center">
+  <img src="docs/images/profile-developers-entry.png" alt="Developers entry in Settings" width="400">
+  <img src="docs/images/profile-resources-entry.png" alt="Resources entry in Settings" width="400">
 </p>
 
 ## Features
