@@ -22,10 +22,6 @@ The profile area links to the developer directory and project resources. These e
   <img src="docs/images/profile.png" alt="FungiDex profile screen" width="250">
 </p>
 
-<p align="center">
-  <img src="docs/images/profile-developers-entry.png" alt="Developers entry in Settings" width="400">
-  <img src="docs/images/profile-resources-entry.png" alt="Resources entry in Settings" width="400">
-</p>
 
 ## Features
 
@@ -54,11 +50,10 @@ The project uses `minSdk 26`, `targetSdk 34`, and `compileSdk 35`.
 
 The following contributions are associated with the **AlvaroOlivix** account in the repository's commit history:
 
-- **Expanded the mycology guide** — developed the guide's text and detail screens and added image zoom support ([PR #82](https://github.com/iesalonsodemadrigal/android-fungidex/pull/82)).
-- **Built the developer directory** — implemented its feature structure, API integration, data mapping, list navigation, and presentation ([PR #21](https://github.com/iesalonsodemadrigal/android-fungidex/pull/21), [PR #48](https://github.com/iesalonsodemadrigal/android-fungidex/pull/48), [PR #59](https://github.com/iesalonsodemadrigal/android-fungidex/pull/59)).
-- **Improved developer data handling** — added result-based error handling and a Room-backed cache with a time-to-live ([PR #62](https://github.com/iesalonsodemadrigal/android-fungidex/pull/62), [PR #70](https://github.com/iesalonsodemadrigal/android-fungidex/pull/70)).
-- **Polished the loading experience** — added skeleton loading feedback to the developer list ([PR #72](https://github.com/iesalonsodemadrigal/android-fungidex/pull/72)).
-
+- **Expanded the mycology guide** — developed the guide's text and detail screens and added image zoom support
+- **Built the developer directory** — implemented its feature structure, API integration, data mapping, list navigation, and presentation
+- **Improved developer data handling** — added result-based error handling and a Room-backed cache with a time-to-live 
+- **Polished the loading experience** — added skeleton loading feedback to the developer list.
 ## Getting started
 
 1. Open the project in Android Studio with JDK 17 or newer and Android SDK Platform 35 installed.
